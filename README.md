@@ -1,78 +1,29 @@
-# UTS Pemrograman Web Service
+# UTS Pemrograman Web
 
-Aplikasi CRUD Biodata menggunakan Laravel 13.
+Aplikasi biodata (CRUD) dengan *Frontend* (HTML, CSS, JavaScript) dan *Backend* (Laravel, REST API, Database).
 
----
+## Tim Pengembang
 
-## ⚙️ Setup Setelah Clone dari GitHub
+* *Frontend:* Reza Ardiansyah (NIM: 24010110173)
+* *Backend:* Muhammada Miq Raja Purnamastu (NIM: 24010110196)
 
-Jalankan perintah berikut **satu per satu** di terminal (PowerShell / CMD) dari folder project:
+[http://127.0.0.1:8000/](http://127.0.0.1:8000/biodata)
 
-### 1. Install dependencies PHP
-```bash
-composer install
-```
+## Struktur
 
-### 2. Buat file konfigurasi `.env`
-```bash
-copy .env.example .env
-```
-
-### 3. Generate Application Key
-```bash
-php artisan key:generate
-```
-
-> ⚠️ Langkah ini **wajib** — tanpa APP_KEY, fitur Edit dan Hapus akan error karena token CSRF gagal divalidasi.
-
-### 4. Buat database & jalankan migrasi
-```bash
-php artisan migrate
-php artisan db:seed
-```
-
-### 5. Buat symlink untuk storage foto
-```bash
-php artisan storage:link
-```
-
-### 6. Jalankan server lokal
-```bash
-php artisan serve
-```
-
-Buka browser ke: **http://localhost:8000**
-
----
-
-## 📋 Ringkasan Perintah (copy-paste sekaligus)
-
-```bash
-composer install
-copy .env.example .env
-php artisan key:generate
-php artisan migrate
-php artisan db:seed
-php artisan storage:link
-php artisan serve
-```
-
----
-
-## ❓ Troubleshoot
-
-| Masalah | Solusi |
-|---------|--------|
-| Edit / Hapus error 419 atau 500 | Pastikan sudah `php artisan key:generate` |
-| Foto tidak tampil | Pastikan sudah `php artisan storage:link` |
-| Halaman error "Class not found" | Pastikan sudah `composer install` |
-| Database error | Pastikan sudah `php artisan migrate` |
-
----
-
-## 🗂️ Fitur
-
-- ✅ Tambah biodata (nama, NIM, deskripsi, foto)
-- ✅ Lihat semua biodata
-- ✅ Edit biodata
-- ✅ Hapus biodata
+```text
+UTS-PEMWEB-/
+├── uts-laravel/
+│   ├── app/
+│   ├── config/
+│   ├── database/
+│   ├── public/
+│   ├── resources/
+│   │   └── views/
+│   └── routes/
+│       ├── api.php
+│       └── web.php
+├── index.html
+├── styles.css
+├── app.js
+└── README.md
