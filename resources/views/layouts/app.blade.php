@@ -128,8 +128,8 @@
             </div>
             <div class="footer-divider"></div>
             <p class="footer-copyright mb-0">
-                &copy; 2025 Dibuat Sejujurnya Oleh Team Anak Agung Ngurah Sugiri Astha Putra Panji dan Bagus Dwi
-                Syahputra Tanpa Mencotek dari Tim Lain
+                &copy; 2025 Dibuat Sejujurnya Oleh Reza Ardiansyah dan Muhammada Mi'raja Purnamastu Tanpa
+                Mencotek dari Tim Lain
             </p>
         </div>
     </footer>

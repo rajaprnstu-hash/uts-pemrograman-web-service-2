@@ -31,7 +31,7 @@
                     @endif
                 </div>
                 <div class="card-body d-flex flex-column">
-                    <h2 class="h5 fw-bold text-lowercase mb-1">{{ $biodata->nama }}</h2>
+                    <h2 class="h5 fw-bold mb-1">{{ $biodata->nama }}</h2>
                     <p class="small text-secondary mb-2">NIM: {{ $biodata->nim }}</p>
                     <p class="small text-muted mb-4 flex-grow-1">{{ $biodata->deskripsi ?? '-' }}</p>
                     <div class="d-flex gap-2 mt-auto">

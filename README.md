@@ -28,6 +28,7 @@ php artisan key:generate
 ### 4. Buat database & jalankan migrasi
 ```bash
 php artisan migrate
+php artisan db:seed
 ```
 
 ### 5. Buat symlink untuk storage foto
@@ -51,6 +52,7 @@ composer install
 copy .env.example .env
 php artisan key:generate
 php artisan migrate
+php artisan db:seed
 php artisan storage:link
 php artisan serve
 ```

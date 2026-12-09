@@ -12,15 +12,24 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
+        Biodata::query()->where('nim', '24010110188')->delete();
+
         Biodata::updateOrCreate(
-            ['nim' => '24010110188'],
+            ['nim' => '24010110173'],
             [
-                'nama' => 'Bagus Dwi Syahputra',
-                'deskripsi' => 'backend',
-                'foto' => '1795597259_pi7-tool-bagus-dwi-syahputra.jpg',
+                'nama' => 'Reza Ardiansyah',
+                'deskripsi' => 'Front End',
+                'foto' => null,
             ]
         );
 
-        
+        Biodata::updateOrCreate(
+            ['nim' => '24010110196'],
+            [
+                'nama' => "Muhammada Mi'raja Purnamastu",
+                'deskripsi' => 'Backend',
+                'foto' => null,
+            ]
+        );
     }
 }
